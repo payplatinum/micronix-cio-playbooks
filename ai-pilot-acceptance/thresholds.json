@@ -1,0 +1,10 @@
+{
+  "currency": "EUR",
+  "minimum_tasks": 12,
+  "min_completion_rate": 0.9,
+  "min_acceptance_rate": 0.9,
+  "max_critical_errors": 0,
+  "review_hourly_cost": 45,
+  "allocated_infrastructure_cost": 6,
+  "max_cost_per_accepted_task": 5
+}

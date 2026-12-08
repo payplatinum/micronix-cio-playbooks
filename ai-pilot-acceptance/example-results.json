@@ -1,0 +1,23 @@
+{
+  "decision": "extend_pilot",
+  "tasks": 12,
+  "completed": 11,
+  "accepted": 10,
+  "critical_errors": 0,
+  "completion_rate": "0.9167",
+  "acceptance_rate": "0.8333",
+  "currency": "EUR",
+  "model_cost": "2.96",
+  "review_minutes": "43.00",
+  "review_cost": "32.25",
+  "allocated_infrastructure_cost": "6.00",
+  "total_cost": "41.21",
+  "cost_per_accepted_task": "4.12",
+  "checks": {
+    "minimum_sample": true,
+    "technical_completion": true,
+    "business_acceptance": false,
+    "critical_errors": true,
+    "cost_per_accepted_task": true
+  }
+}

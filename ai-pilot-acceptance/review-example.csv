@@ -1,0 +1,13 @@
+task_id,scenario,completed,accepted,critical_error,model_cost,review_minutes,review_note
+T01,Invoice routing,yes,yes,no,0.22,3,Correct queue and supporting clause
+T02,Invoice routing,yes,yes,no,0.24,2,Correct treatment of an exception
+T03,Invoice routing,yes,yes,no,0.19,3,Correct supplier match
+T04,Invoice routing,yes,yes,no,0.25,4,Complete handoff
+T05,Policy comparison,yes,yes,no,0.31,5,Relevant clauses linked
+T06,Policy comparison,yes,no,no,0.27,6,Reviewer corrected a material match
+T07,Policy comparison,yes,yes,no,0.25,3,No material differences missed
+T08,Policy comparison,no,no,no,0.22,4,Technical timeout
+T09,Service request summary,yes,yes,no,0.24,3,Clear request and next owner
+T10,Service request summary,yes,yes,no,0.23,3,Deadline tied to source text
+T11,Service request summary,yes,yes,no,0.28,4,Unconfirmed details flagged for review
+T12,Service request summary,yes,yes,no,0.26,3,Decision and supporting context captured
