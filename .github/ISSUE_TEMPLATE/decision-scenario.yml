@@ -1,0 +1,26 @@
+name: Suggest a decision scenario
+description: Propose a CIO or CTO decision that needs a worked template.
+title: "[Scenario] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use a public or anonymised example. Reports in English or Russian are welcome."
+  - type: textarea
+    id: decision
+    attributes:
+      label: What decision is on the table?
+      description: Describe the situation and who owns the decision.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: What constraints and evidence matter?
+      description: Include options, an expected outcome and the information available before approval.
+    validations:
+      required: true
+  - type: input
+    id: related-template
+    attributes:
+      label: Related template
+      description: Link a template or note if it already covers part of the decision.
