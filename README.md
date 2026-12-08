@@ -8,6 +8,7 @@ Record reviewer decisions and costs, then compare the results with the agreed th
 
 | Decision | English | Русский | Worked analysis |
 | --- | --- | --- | --- |
+| Fund a quarterly IT portfolio | [Decision memo](investment-committee/decision.en.md) | [Записка комитету](investment-committee/decision.ru.md) | [Editable workbook and example](investment-committee/) |
 | Offer a separate SaaS environment | [Pricing worksheet](saas-isolation-price-worksheet-en.md) | [Шаблон](saas-isolation-price-worksheet-ru.md) | [Isolation and pricing](https://micronix.info/en/projects/b2b-saas-dedicated-tenant/) |
 | Decide which technical debt to address | [Decision register](technical-debt-decision-register-en.md) | [Реестр](technical-debt-decision-register-ru.md) | [Cost of delay and alternatives](https://micronix.info/en/notes/cio-cto-technical-debt-priorities/) |
 | Evaluate an internal developer platform pilot | [Pilot checklist](internal-platform-pilot-checklist-en.md) | [Чек-лист](internal-platform-pilot-checklist-ru.md) | [Pilot metrics and payback](https://micronix.info/en/notes/cto-internal-developer-platform-pilot/) |
