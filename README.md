@@ -2,6 +2,10 @@
 
 Decision templates for CIOs, CTOs, and engineering leaders. Each worksheet contains a structure to fill in and a worked example. Copy a file into your project, enter your own assumptions, and record who owns the decision and when to review it.
 
+## AI pilot acceptance
+
+Record reviewer decisions and costs, then compare the results with the agreed thresholds. The example runs locally and shows how to decide whether to scale, extend the pilot, or stop. [Acceptance kit](ai-pilot-acceptance/) · [Шаблон решения для руководства](ai-pilot-acceptance/decision.ru.md)
+
 | Decision | English | Русский | Worked analysis |
 | --- | --- | --- | --- |
 | Offer a separate SaaS environment | [Pricing worksheet](saas-isolation-price-worksheet-en.md) | [Шаблон](saas-isolation-price-worksheet-ru.md) | [Isolation and pricing](https://micronix.info/en/projects/b2b-saas-dedicated-tenant/) |
@@ -10,3 +14,5 @@ Decision templates for CIOs, CTOs, and engineering leaders. Each worksheet conta
 | Evaluate a company before an acquisition | [Due diligence brief](technical-due-diligence-brief-en.md) | [Записка](technical-due-diligence-brief-ru.md) | [Evidence and integration cost](https://micronix.info/en/notes/cio-cto-technical-due-diligence/) |
 
 The worksheets are published on Micronix under [IT Practice](https://micronix.info/en/practice/). The [CIO and CTO decisions series](https://micronix.info/en/management/#cto-decisions) links to the full articles, calculations, and tools.
+
+[Suggest a decision scenario](https://github.com/payplatinum/micronix-cio-playbooks/issues/new?template=decision-scenario.yml) · [License and reuse](LICENSE.md)
